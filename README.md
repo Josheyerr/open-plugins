@@ -22,7 +22,7 @@
 <!-- catalog:start -->
 | | Category | Plugin | What it does | Minecraft | Status |
 | :-: | --- | --- | --- | --- | --- |
-| <img src="assets/admin.svg" width="40" alt=""> | **Admin** | [Empty slot](plugins/admin/your-plugin) | Waiting for a plugin | – | – |
+| <img src="assets/admin.svg" width="40" alt=""> | **Admin** | [liteBans](plugins/admin/your-plugin/jar/LiteBans.jar) | 1 | – | – |
 | <img src="assets/economy.svg" width="40" alt=""> | **Economy** | [Empty slot](plugins/economy/your-plugin) | Waiting for a plugin | – | – |
 | <img src="assets/gameplay.svg" width="40" alt=""> | **Gameplay** | [Empty slot](plugins/gameplay/your-plugin) | Waiting for a plugin | – | – |
 | <img src="assets/chat.svg" width="40" alt=""> | **Chat** | [Empty slot](plugins/chat/your-plugin) | Waiting for a plugin | – | – |
