@@ -9,15 +9,12 @@
 
 <p align="center">
   <a href="https://papermc.io"><img src="https://img.shields.io/badge/for-Paper%20%2F%20Spigot-3f6fb0?style=flat-square" alt="For Paper and Spigot"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-4d9a3c?style=flat-square" alt="MIT license"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/slots-open-e8b92e?style=flat-square" alt="Slots open"></a>
 </p>
 
 <p align="center">
   <a href="#the-inventory">Inventory</a> ·
-  <a href="#install-a-plugin">Install</a> ·
-  <a href="#fill-a-slot">Fill a slot</a> ·
-  <a href="#whats-in-a-slot">What's in a slot</a>
+  <a href="#install-a-plugin">Install</a>
 </p>
 
 ## The inventory
@@ -38,49 +35,3 @@
 1. Open a plugin from the table and check that it supports your Minecraft version.
 2. Download the file from its `jar/` folder.
 3. Put it in your server's `plugins/` folder and restart.
-
-## Fill a slot
-
-1. Rename a `your-plugin` folder, such as `plugins/economy/your-plugin`, to your plugin's name.
-2. Add your code to `source/` and your built file to `jar/`.
-3. Fill in `plugin.json`, and change `status` from `placeholder` to `beta` or `stable`.
-4. Refresh the table above:
-
-   ```sh
-   node scripts/catalog.mjs
-   ```
-
-Slot already taken? Copy [`template/`](template/) into any category to make another. The full guide is in [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## What's in a slot
-
-```text
-plugins/economy/your-plugin/
-├── README.md      commands, permissions and config
-├── plugin.json    name, version and status for the table
-├── source/        the code
-└── jar/           the file servers install
-```
-
-<details>
-<summary><b>What kind of plugin goes where?</b></summary>
-<br>
-
-| Category | Good fits |
-| --- | --- |
-| **Admin** | Moderation, permissions, logging, staff tools |
-| **Economy** | Shops, currencies, auctions, jobs |
-| **Gameplay** | Combat, minigames, custom items, quests |
-| **Chat** | Formatting, channels, private messages, Discord links |
-| **World** | Generation, protection, regions, building tools |
-| **Utility** | Homes, warps, performance, libraries |
-
-Need another category? Add a folder to `plugins/` and it appears in the table. An `assets/<category>.svg` file gives it an icon.
-
-</details>
-
-## License
-
-This repository is [MIT licensed](LICENSE). A plugin that lists a different license in its `plugin.json` keeps that license.
-
-Only add plugins you wrote or are allowed to share.

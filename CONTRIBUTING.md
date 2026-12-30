@@ -20,5 +20,4 @@ Plugins you wrote, or plugins whose license allows redistribution. Keep the orig
 | `summary` | One line, shown in the catalog |
 | `version` | Plugin version, such as `1.0.0` |
 | `minecraft` | Supported versions, such as `1.21.x` |
-| `license` | License name, such as `MIT` |
 | `author` | Who made it |

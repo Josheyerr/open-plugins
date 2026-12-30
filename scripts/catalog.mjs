@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const START = "<!-- catalog:start -->";
 const END = "<!-- catalog:end -->";
-const FIELDS = ["name", "status", "summary", "version", "minecraft", "license", "author"];
+const FIELDS = ["name", "status", "summary", "version", "minecraft", "author"];
 const STATUSES = ["placeholder", "beta", "stable"];
 const ORDER = ["admin", "economy", "gameplay", "chat", "world", "utility"];
 
