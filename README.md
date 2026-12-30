@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Open Minecraft server plugins, one slot at a time.</b><br>
-  Source, jar and docs for each plugin, together in one folder.
+  The jar and docs for each plugin, together in one folder.
 </p>
 
 <p align="center">

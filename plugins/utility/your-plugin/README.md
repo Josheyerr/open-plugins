@@ -18,7 +18,3 @@ One or two sentences on what the plugin does and who it is for.
 ## Configuration
 
 List the settings in `config.yml` that people are likely to change.
-
-## Building
-
-Source lives in [`source/`](source/). Say which Java version and build command to use.

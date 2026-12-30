@@ -2,7 +2,7 @@
 
 1. Pick a category folder in [`plugins/`](plugins/).
 2. Rename its `your-plugin` folder, or copy [`template/`](template/) if the placeholder is taken. Use lowercase words joined by hyphens, like `simple-homes`.
-3. Put the code in `source/` and the finished jar in `jar/`.
+3. Put the finished jar in `jar/`.
 4. Fill in `plugin.json` and change `status` to `beta` or `stable`.
 5. Rewrite the plugin's `README.md`.
 6. Run `node scripts/catalog.mjs` to update the table in the main README.
