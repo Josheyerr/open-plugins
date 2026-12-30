@@ -1,0 +1,17 @@
+# Build output (finished jars in plugins/*/*/jar/ are kept)
+build/
+target/
+out/
+.gradle/
+*.class
+
+# Editors and OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local test servers and secrets
+run/
+.env

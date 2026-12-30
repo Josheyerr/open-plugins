@@ -1,0 +1,9 @@
+{
+  "name": "Your Plugin",
+  "status": "placeholder",
+  "summary": "One line on what it does for a server.",
+  "version": "0.0.0",
+  "minecraft": "1.21.x",
+  "license": "MIT",
+  "author": "your-github-name"
+}
